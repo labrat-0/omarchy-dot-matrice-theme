@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Dot Matrice: the mickdonahue.io palette. The interface is pure greyscale;
+# the terminal colours are desaturated just enough to stay distinguishable.
+accent = "#e4e4e7"
+selection = "#2a2a2e"
+muted = "#7a7a80"
+
+background = "#0a0a0b"
+dark_background = "#070708"
+darker_background = "#050506"
+lighter_background = "#1c1c1f"
+
+foreground = "#f4f4f5"
+dark_foreground = "#7a7a80"
+light_foreground = "#b4b4b8"
+bright_foreground = "#ffffff"
+
+red = "#d88a8a"
+yellow = "#cfc6a4"
+orange = "#d2ad94"
+green = "#a6b8a6"
+cyan = "#a3bcbc"
+blue = "#a3adc4"
+magenta = "#bba6bb"
+brown = "#8f8478"
+
+bright_red = "#eab4b4"
+bright_yellow = "#e4dfc8"
+bright_green = "#cdd8cd"
+bright_cyan = "#cddcdc"
+bright_blue = "#ccd2df"
+bright_magenta = "#dacdda"
