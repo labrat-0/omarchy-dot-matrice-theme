@@ -1,7 +1,7 @@
 mode = "dark"
 
-# Dot Matrice: the mickdonahue.io palette. The interface is pure greyscale;
-# the terminal colours are desaturated just enough to stay distinguishable.
+# Dot Matrice: the mickdonahue.io palette. The interface is pure grayscale;
+# the terminal colors are desaturated just enough to stay distinguishable.
 accent = "#e4e4e7"
 selection = "#2a2a2e"
 muted = "#7a7a80"

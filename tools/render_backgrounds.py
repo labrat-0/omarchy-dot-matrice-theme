@@ -1,10 +1,10 @@
 #!/usr/bin/env -S python3 -I
-"""Render the Dot Matrice backgrounds: one still dot grid per colour.
+"""Render the Dot Matrice backgrounds: one still dot grid per color.
 
-Each frame is a dot every 11 px (the wallpaper's 7 px grid at 1.6x), centred
+Each frame is a dot every 11 px (the wallpaper's 7 px grid at 1.6x), centered
 on pixel 5 of each cell, with the small soft profile the original stills used
-(100% at the centre, 85% one pixel out, 65% diagonally, 20% two pixels out),
-drawn in the colour over #0a0a0b. `--alpha` is the centre's opacity.
+(100% at the center, 85% one pixel out, 65% diagonally, 20% two pixels out),
+drawn in the color over #0a0a0b. `--alpha` is the center's opacity.
 
   python3 -I tools/render_backgrounds.py [--alpha 0.32]
 
@@ -29,7 +29,7 @@ def rgb(hexcolor):
 
 PERIOD = 11
 CENTER = 5
-# Opacity of a dot pixel by its distance from the centre, as (|dx|, |dy|).
+# Opacity of a dot pixel by its distance from the center, as (|dx|, |dy|).
 PROFILE = {(0, 0): 1.0, (0, 1): 0.85, (1, 0): 0.85, (1, 1): 0.65,
            (0, 2): 0.2, (2, 0): 0.2, (1, 2): 0.1, (2, 1): 0.1}
 

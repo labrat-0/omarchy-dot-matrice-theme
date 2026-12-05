@@ -11,8 +11,8 @@
 
 # Dot Matrice
 
-A monochrome Omarchy theme: near-black, soft greys and a field of dots. The interface is pure
-greyscale; terminal colours are desaturated just enough to stay readable.
+A monochrome Omarchy theme: near-black, soft grays and a field of dots. The interface is pure
+grayscale; terminal colors are desaturated just enough to stay readable.
 
 ![Dot Matrice](preview.png)
 
@@ -27,7 +27,7 @@ Or use _Install > Style > Theme_ in the Omarchy menu with the URL above.
 
 ## Make the dots move
 
-The theme ships eleven still backgrounds, one grid per dot colour: white, ice blue, sage, amber,
+The theme ships eleven still backgrounds, one grid per dot color: white, ice blue, sage, amber,
 soft violet, purple, rose, teal, mint, coral and steel. Cycle them with `Super + Ctrl + W`.
 
 For a live grid that glows and parts around your cursor, add the companion plugin:
@@ -38,7 +38,7 @@ omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
 
 ![Live dots](https://raw.githubusercontent.com/labrat-0/omarchy-dot-matrice/main/demo.webp)
 
-It shows only while this theme is active and follows whichever background colour you pick.
+It shows only while this theme is active and follows whichever background color you pick.
 See [omarchy-dot-matrice](https://github.com/labrat-0/omarchy-dot-matrice) for details.
 
 ## Better together
@@ -46,7 +46,7 @@ See [omarchy-dot-matrice](https://github.com/labrat-0/omarchy-dot-matrice) for d
 Dot Matrice is at its best with its two companions:
 
 - [**Dot Matrice live wallpaper**](https://github.com/labrat-0/omarchy-dot-matrice): the grid comes alive under your cursor.
-- [**OmaFade**](https://github.com/labrat-0/omarchy-omafade): make windows see-through from the bar so the dots show behind your work. Videos always stay solid, and its popup picks up your dot colour.
+- [**OmaFade**](https://github.com/labrat-0/omarchy-omafade): make windows see-through from the bar so the dots show behind your work. Videos always stay solid, and its popup picks up your dot color.
 
 ```bash
 omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
@@ -55,7 +55,7 @@ omarchy plugin add https://github.com/labrat-0/omarchy-omafade.git --enable
 
 ## Redrawing the backgrounds
 
-The eleven backgrounds are rendered, not photographs. To change the colours or brightness, edit
+The eleven backgrounds are rendered, not photographs. To change the colors or brightness, edit
 `PALETTE` in `tools/render_backgrounds.py` and run:
 
 ```bash
@@ -66,7 +66,7 @@ It needs ImageMagick. Then reapply the theme (`omarchy theme set "Dot Matrice"`)
 
 ## Palette
 
-| Role | Colour |
+| Role | Color |
 | --- | --- |
 | background | `#0a0a0b` |
 | foreground | `#f4f4f5` |
