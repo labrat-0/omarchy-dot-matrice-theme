@@ -41,6 +41,18 @@ omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
 It shows only while this theme is active and follows whichever background colour you pick.
 See [omarchy-dot-matrice](https://github.com/labrat-0/omarchy-dot-matrice) for details.
 
+## Better together
+
+Dot Matrice is at its best with its two companions:
+
+- [**Dot Matrice live wallpaper**](https://github.com/labrat-0/omarchy-dot-matrice): the grid comes alive under your cursor.
+- [**OmaFade**](https://github.com/labrat-0/omarchy-omafade): make windows see-through from the bar so the dots show behind your work. Videos always stay solid, and its popup picks up your dot colour.
+
+```bash
+omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
+omarchy plugin add https://github.com/labrat-0/omarchy-omafade.git --enable
+```
+
 ## Palette
 
 | Role | Colour |
