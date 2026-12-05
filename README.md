@@ -53,6 +53,17 @@ omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
 omarchy plugin add https://github.com/labrat-0/omarchy-omafade.git --enable
 ```
 
+## Redrawing the backgrounds
+
+The eleven backgrounds are rendered, not photographs. To change the colours or brightness, edit
+`PALETTE` in `tools/render_backgrounds.py` and run:
+
+```bash
+python3 -I tools/render_backgrounds.py --alpha 0.32
+```
+
+It needs ImageMagick. Then reapply the theme (`omarchy theme set "Dot Matrice"`) to pick them up.
+
 ## Palette
 
 | Role | Colour |
