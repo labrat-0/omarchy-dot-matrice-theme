@@ -19,7 +19,8 @@ PALETTE = [
     ("white", "#f4f4f5"), ("ice-blue", "#6fd0ff"), ("sage", "#8fe57a"), ("amber", "#ffb52e"),
     ("soft-violet", "#b19bff"), ("purple", "#a45cff"), ("rose", "#ff7ab8"), ("teal", "#2fe6d2"),
     ("mint", "#6dffc9"), ("coral", "#ff7a5c"), ("steel", "#8fb4e8"), ("red", "#ff4d5a"),
-    ("sand", "#e6c9a0"), ("dusk-blue", "#7f9bd6"),
+    ("sand", "#e6c9a0"), ("dusk-blue", "#7f9bd6"), ("butter", "#f2e18c"), ("cobalt", "#5b7cff"),
+    ("orchid", "#e07be0"), ("ash", "#a8a8b0"),
 ]
 BACKGROUND = (0x0a, 0x0a, 0x0b)
 
