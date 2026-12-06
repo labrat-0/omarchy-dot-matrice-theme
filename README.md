@@ -27,8 +27,8 @@ Or use _Install > Style > Theme_ in the Omarchy menu with the URL above.
 
 ## Make the dots move
 
-The theme ships twelve still backgrounds, one grid per dot color: white, ice blue, sage, amber,
-soft violet, purple, rose, teal, mint, coral, steel and red. Cycle them with `Super + Ctrl + W`.
+The theme ships fourteen still backgrounds, one grid per dot color: white, ice blue, sage, amber,
+soft violet, purple, rose, teal, mint, coral, steel, red, sand and dusk blue. Cycle them with `Super + Ctrl + W`.
 
 For a live grid that glows and parts around your cursor, add the companion plugin:
 
@@ -55,7 +55,7 @@ omarchy plugin add https://github.com/labrat-0/omarchy-omafade.git --enable
 
 ## Redrawing the backgrounds
 
-The twelve backgrounds are rendered, not photographs. To change the colors or brightness, edit
+The fourteen backgrounds are rendered, not photographs. To change the colors or brightness, edit
 `PALETTE` in `tools/render_backgrounds.py` and run:
 
 ```bash
