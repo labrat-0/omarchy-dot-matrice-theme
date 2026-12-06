@@ -31,22 +31,23 @@ The theme ships eighteen still backgrounds, one grid per dot color: white, ice b
 soft violet, purple, rose, teal, mint, coral, steel, red, sand, dusk blue, butter, cobalt, orchid
 and ash. Cycle them with `Super + Ctrl + W`.
 
-For a live grid that glows and parts around your cursor, add the companion plugin:
+For a live grid that glows and parts around your cursor, add the companion plugin, OmaDots:
 
 ```bash
 omarchy plugin add https://github.com/labrat-0/omarchy-dot-matrice.git --enable
 ```
 
-![Live dots](https://raw.githubusercontent.com/labrat-0/omarchy-dot-matrice/main/demo.webp)
+![Live dots](https://raw.githubusercontent.com/labrat-0/omarchy-dot-matrice/main/in-action.webp)
 
 It shows only while this theme is active and follows whichever background color you pick.
-See [omarchy-dot-matrice](https://github.com/labrat-0/omarchy-dot-matrice) for details.
+Its panel of dot tiles sets the color, spacing, grid pattern, a dot pointer and window borders. See
+[OmaDots](https://github.com/labrat-0/omarchy-dot-matrice) for details.
 
 ## Better together
 
 Dot Matrice is at its best with its two companions:
 
-- [**Dot Matrice live wallpaper**](https://github.com/labrat-0/omarchy-dot-matrice): the grid comes alive under your cursor.
+- [**OmaDots**](https://github.com/labrat-0/omarchy-dot-matrice): the live wallpaper, the grid comes alive under your cursor.
 - [**OmaFade**](https://github.com/labrat-0/omarchy-omafade): make windows see-through from the bar so the dots show behind your work. Videos always stay solid, and its popup picks up your dot color.
 
 ```bash
