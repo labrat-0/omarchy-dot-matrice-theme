@@ -3,7 +3,7 @@
 <a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/omarchy-dot-matrice-theme/main/.github/ratlabs-banner.svg?v=202612050800" alt="RatLabs · Dot Matrice" width="100%"></a>
 
 ![omarchy](https://img.shields.io/badge/omarchy-theme-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
-![backgrounds](https://img.shields.io/badge/backgrounds-11-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
+![backgrounds](https://img.shields.io/badge/backgrounds-18-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
 ![license](https://img.shields.io/badge/license-MIT-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
 [![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
 
@@ -57,14 +57,8 @@ omarchy plugin add https://github.com/labrat-0/omarchy-omafade.git --enable
 
 ## Redrawing the backgrounds
 
-The eighteen backgrounds are rendered, not photographs. To change the colors or brightness, edit
-`PALETTE` in `tools/render_backgrounds.py` and run:
-
-```bash
-python3 -I tools/render_backgrounds.py --alpha 0.32
-```
-
-It needs ImageMagick. Then reapply the theme (`omarchy theme set "Dot Matrice"`) to pick them up.
+The eighteen backgrounds are original dot-grid renders. The [wallpaper tools repository](https://github.com/labrat-0/omarchy-dot-matrice-tools)
+contains the renderer and instructions for adjusting the colors or brightness.
 
 ## Palette
 
